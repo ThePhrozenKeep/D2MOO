@@ -1683,7 +1683,7 @@ __forceinline void __fastcall UNITS_UpdateOtherAnimRateAndVelocity(D2UnitStrc* p
 
 
 //1.10f: Inlined
-//1.13c: D2Common.0x6FD80BD0
+//1.13c: D2Common.0x6FD80C70
 //1.14d: 0x006214A0
 BOOL UNITS_CanAnimModeUseVelocityModifier(int nUnitType, int nAnimMode, D2UnitStrc* pUnit, int nClassId)
 {
