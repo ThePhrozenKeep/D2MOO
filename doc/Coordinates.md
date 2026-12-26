@@ -97,4 +97,19 @@ Starts at the bottom-left of the screen. X faces to the right, Y faces up.
 
 # Naming convention in D2Moo
 
-TODO
+Put the precision in the name, so that it's clear which coordinates a variable holds and when a conversion is needed.
+
+| Coordinates         | Names                                                                    | Examples                                                             |
+|---------------------|--------------------------------------------------------------------------|----------------------------------------------------------------------|
+| Floor tiles         | `nTileX`/`nTileY`, `nTileXPos`/`nTileYPos`, `nTileWidth`/`nTileHeight`   | `D2DrlgCoordsStrc`                                                   |
+| Subtiles/Gamecoords | `nSubtileX`/`nSubtileY`, `nSubtileWidth`/`nSubtileHeight`, `tGameCoords` | `D2DrlgCoordsStrc`, `D2StaticPathStrc`                               |
+| Fractional          | `dwPrecisionX`/`dwPrecisionY`                                            | `D2FP32_16`, used for `tGameCoords` in `D2DynamicPathStrc`           |
+| Client pixels       | `dwClientCoordX`/`dwClientCoordY`                                        | `D2StaticPathStrc`, `D2DynamicPathStrc`                              |
+
+The type also says something about the precision:
+
+- `D2FP32_16` holds `Fractional` coordinates. `wPosX`/`wPosY` are the subtile, and `wOffsetX`/`wOffsetY` are the position within it.
+- `D2PathPointStrc` holds the subtile of a path point as two 16bit values.
+- `D2CoordStrc` is a pair of `int` that is used for several precisions, so the name of the variable has to tell which one it is.
+
+Avoid plain names such as `nX` and `nPosX` for new variables. `nTargetX`/`nTargetY` say what the coordinates are for, but not their precision, so add a comment if it isn't obvious.
