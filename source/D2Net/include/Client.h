@@ -43,7 +43,7 @@ DWORD __stdcall CLIENT_ReceiveThreadProc(void* pUnused);
 int32_t __stdcall CLIENT_ParseReceiveBuffer();
 //D2Net.0x6FC01760 (#10005)
 //1.14d: 0x0052AE50
-D2NET_DLL_DECL int32_t __stdcall CLIENT_Send(int32_t nUnused, const uint8_t* pBuffer, int32_t nBufferSize);
+D2NET_DLL_DECL int32_t __stdcall CLIENT_SendPacketToServer(int32_t nUnused, const uint8_t* pBuffer, int32_t nBufferSize);
 //D2Net.0x6FC01810
 //1.14d: 0x0052AEB0
 void __fastcall CLIENT_EnqueuePacketsFromLocalServer(D2NetReceiveBufferStrc* pBuffer, int32_t nBufferSize);

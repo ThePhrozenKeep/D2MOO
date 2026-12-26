@@ -5,7 +5,7 @@ EXPORTS
 	SERVER_WaitForSingleObject				@10002 NONAME
 	SERVER_Initialize						@10003 NONAME
 	SERVER_Release							@10004 NONAME
-	CLIENT_Send								@10005 NONAME
+	CLIENT_SendPacketToServer				@10005 NONAME
 	SERVER_SendPacketToClient				@10006 NONAME
 	CLIENT_DequeueGamePacket				@10007 NONAME
 	CLIENT_DequeueSystemPacket				@10008 NONAME

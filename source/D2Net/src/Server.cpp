@@ -591,7 +591,7 @@ int32_t __fastcall SERVER_GetClientPacketSize(D2NetReceiveBufferStrc* pBuffer, u
 //D2Net.0x6FC01FA0 (#10039)
 D2NET_CLIENT_SendFunctionType __stdcall SERVER_GetClientSendFunction()
 {
-	return CLIENT_Send;
+	return CLIENT_SendPacketToServer;
 }
 
 //D2Net.0x6FC01FB0 (#10040)
